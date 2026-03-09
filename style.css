@@ -1,0 +1,436 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Satisfy", cursive; 
+font-weight: bold;
+}
+
+
+html{
+scroll-behavior: smooth;
+}
+
+.logo{
+font-size:22px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+background:#371305;
+color:wheat;
+}
+
+.nav-buttons {
+margin-left:auto;
+padding:8px 15px;
+border:none;
+color:wheat;
+border-radius:5px;
+cursor:pointer;
+}
+
+.nav-buttons a{
+margin-left:10px;
+padding:8px 15px;
+text-decoration:none;
+border-radius:5px;
+background:#371305;
+color:wheat;
+display:inline-block;
+}
+
+.signin{
+background-color:wheat;
+color:#371305;
+border-radius:  6px;
+padding: 10px 20px;
+}
+
+.signup{
+background-color: wheat;
+color:#371305;
+border-radius: 6px;
+padding: 10px 20px;
+}
+
+.hero{
+height:90vh;
+background-image:url(img/library.jpeg);
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding-left: 90px;
+position:relative;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+}
+
+.hero-text{
+position:relative;
+color:wheat;
+max-width:500px;
+}
+
+.hero-text h1{
+font-size:48px;
+margin-bottom:20px;
+padding: 10px 20px;
+}
+
+.hero-text p{
+font-size:18px;
+margin-bottom:25px;
+padding: 10px 20px;
+line-height:1.6;
+}
+
+.explore{
+background-color:#371305;
+padding:12px 20px;
+border:none;
+border-radius:6px;
+color:wheat;
+font-size:16px;
+cursor:pointer;
+text-decoration: none;
+transition: 0.3s;
+}
+
+.books-section{
+padding:80px 40px;
+text-align:center;
+background:wheat;
+}
+
+.books-section h2{
+font-size:30px;
+margin-bottom:40px;
+color:#371305;
+}
+
+.books-section p{
+font-size:30px;
+margin-bottom:40px;
+color:wheat;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+}
+
+.card{
+width:200px;
+background:#371305;
+border-radius:12px;
+padding:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card img{
+width:100%;
+border-radius:8px;
+margin-bottom:10px;
+}
+
+.card h3{
+font-size:18px;
+margin:10px 0;
+}
+
+
+.book-buttons{
+display:flex;
+justify-content:space-between;
+margin-top:10px;
+}
+
+.book-buttons a{
+text-decoration:none;
+background:wheat;
+color:#371305;
+padding:6px 12px;
+border-radius:6px;
+font-size:14px;
+transition:0.3s;
+}
+
+.book-buttons a:hover{
+background:#87431D;
+}
+
+#about {
+  padding: 50px;
+  max-width: 800px;
+  margin: 50px auto; 
+  background-color: #371305;
+  border: 3px solid wheat; 
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+#about h2 {
+  font-size: 36px;
+  color: wheat;
+  margin-bottom: 20px;
+}
+
+#about p {
+  font-size: 18px;
+  line-height: 1.8;
+  color:wheat;
+}
+
+.about {
+background-color:wheat;
+}
+
+#contact {
+  padding: 50px;
+  background-color: wheat;
+  text-align: center;
+}
+
+#contact h2 {
+  font-size: 36px;
+  color:#371305;
+  margin-bottom: 30px;
+}
+
+#contact form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+#contact input,
+#contact textarea {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #371305;
+  font-size: 16px;
+  resize: none;
+}
+
+#contact textarea {
+  height: 120px;
+}
+
+input::placeholder{
+color: wheat;
+}
+
+textarea::placeholder{
+color:wheat;
+}
+
+input, textarea{
+background-color:#371305;
+border:2px solid wheat;
+color: wheat;
+}
+
+#contact button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  background-color: #371305;
+  color: wheat;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+#contact button:hover {
+  background-color: #5e2f0d;
+  transform: scale(1.05);
+}
+
+.form-page{
+font-family: Arial;
+background:wheat;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.auth-box{
+
+width:350px;
+background:wheat;
+padding:40px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+text-align:center;
+
+}
+
+
+.auth-box h2{
+color:#371305;
+margin-bottom:25px;
+}
+
+
+.auth-box input{
+
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:6px;
+border:1px solid #371305;
+font-size:14px;
+}
+
+.auth-box input:focus{
+outline:none;
+border:1px solid #371305;
+}
+
+.auth-btn{
+width:100%;
+padding:12px;
+background:#371305;
+color:wheat;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+margin-top:10px;
+}
+
+.auth-btn:hover{
+background:#371305;
+}
+
+.switch{
+margin-top:15px;
+font-size:14px;
+}
+
+.switch a{
+color:#371305;
+text-decoration:none;
+font-weight:bold;
+}
+
+body{
+font-family:sans-serif;
+background:wheat;
+margin:0;
+}
+
+.top-bar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:wheat;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.top-bar a{
+text-decoration:none;
+color:#371305;
+font-size:15px;
+}
+
+.purchase-box{
+width:450px;
+background:wheat;
+margin:60px auto;
+padding:35px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.purchase-box h1{
+text-align:center;
+color:#371305;
+margin-bottom:25px;
+}
+
+.purchase-box label{
+display:block;
+margin-top:10px;
+margin-bottom:5px;
+font-weight:500;
+}
+
+.purchase-box input,
+.purchase-box textarea,
+.purchase-box select{
+
+width:100%;
+padding:10px;
+border:1px solid #371305;
+border-radius:6px;
+margin-bottom:10px;
+font-size:14px;
+
+}
+.purchase-box textarea{
+height:80px;
+}
+
+select{
+width:100%;
+padding:10px;
+background:wheat;
+color:#371305;
+border:1px solid #371305;
+border-radius:6px;
+font-size:14px;
+}
+
+select:focus{
+outline:none;
+border:1px solid #371305;
+}
+
+.purchase-box option{
+background-color: wheat;
+color: #371305;
+}
+
+.purchase-btn{
+width:100%;
+padding:12px;
+background:#371305;
+color:wheat;
+border:none;
+border-radius:6px;
+font-size:16px;
+cursor:pointer;
+margin-top:10px;
+}
+
+.purchase-btn:hover{
+background:#371305;
+}
